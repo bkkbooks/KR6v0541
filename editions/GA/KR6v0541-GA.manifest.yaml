@@ -1,0 +1,1788 @@
+canonical_identifier: bkk:krp/KR6v0541/GA/v1
+canonical_location: https://kanripo.org/bkk/KR6v0541/GA/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 泉州開元寺志
+  identifiers:
+    krp: KR6v0541
+    cbeta: GA058n0062
+    cbeta_old_id: GA058n0062
+    authorityid: CA0008127
+    json_key: GA0062
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/GA/GA058/GA058n0062.xml
+    old_id: GA058n0062
+  edition:
+    short: GA
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0541_000-GA.yaml, hash: 'sha256:95a56cb053c9c183e7bee5d23ac23f5a1e1e44f9e0f43d9868e52621a00cff8d'}
+  - {seq: 1, filename: KR6v0541_001-GA.yaml, hash: 'sha256:a5729d9df21c1a970b6e17e664ccc02b97c60f16e092499a415fad8b23ce14fa'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0541_000-GA.markers.yaml, hash: 'sha256:79e5afa1be06d65b426443b1b5224688694dfc008732654515b9bd04eda7e89d'}
+  - {seq: 1, role: markers, filename: assets/KR6v0541_001-GA.markers.yaml, hash: 'sha256:417c4b9384de81f07b985bce8eff9c1a96a20d69be5b06121dac6444659f6086'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-juan-start
+    span:
+    - body
+    - 0
+    - 25297
+  label: 泉州開元寺志
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-2
+    span:
+    - body
+    - 587
+    - 587
+  label: 重刻序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-3
+    span:
+    - body
+    - 1297
+    - 1297
+  label: 建置志
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-4
+    span:
+    - body
+    - 1320
+    - 1320
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-5
+    span:
+    - body
+    - 1388
+    - 1388
+  label: 大開元萬壽禪寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-6
+    span:
+    - body
+    - 1798
+    - 1798
+  label: 紫雲大殿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-7
+    span:
+    - body
+    - 2016
+    - 2016
+  label: 甘露戒壇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-8
+    span:
+    - body
+    - 2317
+    - 2317
+  label: 法堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-9
+    span:
+    - body
+    - 2452
+    - 2452
+  label: 禪堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-10
+    span:
+    - body
+    - 2521
+    - 2521
+  label: 雙桂堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-11
+    span:
+    - body
+    - 2721
+    - 2721
+  label: 檀越祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-12
+    span:
+    - body
+    - 2795
+    - 2795
+  label: 伽藍祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-13
+    span:
+    - body
+    - 2934
+    - 2934
+  label: 聖王殿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-14
+    span:
+    - body
+    - 3050
+    - 3050
+  label: 東塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-15
+    span:
+    - body
+    - 3553
+    - 3553
+  label: 西塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-16
+    span:
+    - body
+    - 3889
+    - 3889
+  label: 拜聖亭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-17
+    span:
+    - body
+    - 3939
+    - 3939
+  label: 三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-18
+    span:
+    - body
+    - 4011
+    - 4011
+  label: 東西二坊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-19
+    span:
+    - body
+    - 4088
+    - 4088
+  label: 鐘樓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-20
+    span:
+    - body
+    - 4119
+    - 4119
+  label: 經樓
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-21
+    span:
+    - body
+    - 4171
+    - 4171
+  label: 寢堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-22
+    span:
+    - body
+    - 4225
+    - 4225
+  label: 方丈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-23
+    span:
+    - body
+    - 4261
+    - 4261
+  label: 舊檀越祠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-24
+    span:
+    - body
+    - 4298
+    - 4298
+  label: 舊祖師堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-25
+    span:
+    - body
+    - 4346
+    - 4346
+  label: 東藏殿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-26
+    span:
+    - body
+    - 4420
+    - 4420
+  label: 西藏殿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-27
+    span:
+    - body
+    - 4475
+    - 4475
+  label: 蒙堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-28
+    span:
+    - body
+    - 4523
+    - 4523
+  label: 支院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-29
+    span:
+    - body
+    - 4525
+    - 4525
+  label: 尊勝院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-30
+    span:
+    - body
+    - 4674
+    - 4674
+  label: 東塔院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-31
+    span:
+    - body
+    - 4789
+    - 4789
+  label: 建法院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-32
+    span:
+    - body
+    - 4832
+    - 4832
+  label: 東律袒膊院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-33
+    span:
+    - body
+    - 4876
+    - 4876
+  label: 舊法華院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-34
+    span:
+    - body
+    - 4926
+    - 4926
+  label: 西羅漢院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-35
+    span:
+    - body
+    - 4964
+    - 4964
+  label: 羅漢閣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-36
+    span:
+    - body
+    - 4995
+    - 4995
+  label: 清涼精舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-37
+    span:
+    - body
+    - 5056
+    - 5056
+  label: 淨土外白衣院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-38
+    span:
+    - body
+    - 5091
+    - 5091
+  label: 地藏院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-39
+    span:
+    - body
+    - 5126
+    - 5126
+  label: 慈恩院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-40
+    span:
+    - body
+    - 5153
+    - 5153
+  label: 九佛院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-41
+    span:
+    - body
+    - 5185
+    - 5185
+  label: 法興院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-42
+    span:
+    - body
+    - 5203
+    - 5203
+  label: 東金身院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-43
+    span:
+    - body
+    - 5252
+    - 5252
+  label: 清吟院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-44
+    span:
+    - body
+    - 5293
+    - 5293
+  label: 新法華院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-45
+    span:
+    - body
+    - 5318
+    - 5318
+  label: 東天王院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-46
+    span:
+    - body
+    - 5347
+    - 5347
+  label: 清隱院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-47
+    span:
+    - body
+    - 5373
+    - 5373
+  label: 報恩院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-48
+    span:
+    - body
+    - 5396
+    - 5396
+  label: 報劬戒律院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-49
+    span:
+    - body
+    - 5447
+    - 5447
+  label: 奉先院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-50
+    span:
+    - body
+    - 5462
+    - 5462
+  label: 文殊東院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-51
+    span:
+    - body
+    - 5481
+    - 5481
+  label: 西塔院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-52
+    span:
+    - body
+    - 5554
+    - 5554
+  label: 上方院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-53
+    span:
+    - body
+    - 5577
+    - 5577
+  label: 泗洲律院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-54
+    span:
+    - body
+    - 5603
+    - 5603
+  label: 浴室院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-55
+    span:
+    - body
+    - 5627
+    - 5627
+  label: 六祖東院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-56
+    span:
+    - body
+    - 5658
+    - 5658
+  label: 藥師院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-57
+    span:
+    - body
+    - 5679
+    - 5679
+  label: 棲隱禪院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-58
+    span:
+    - body
+    - 5738
+    - 5738
+  label: 菩提院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-59
+    span:
+    - body
+    - 5765
+    - 5765
+  label: 天祐院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-60
+    span:
+    - body
+    - 5795
+    - 5795
+  label: 深沙院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-61
+    span:
+    - body
+    - 5826
+    - 5826
+  label: 西上生院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-62
+    span:
+    - body
+    - 5842
+    - 5842
+  label: 草堂院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-63
+    span:
+    - body
+    - 5872
+    - 5872
+  label: 興福禪院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-64
+    span:
+    - body
+    - 5930
+    - 5930
+  label: 東泗洲院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-65
+    span:
+    - body
+    - 5974
+    - 5974
+  label: 千佛院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-66
+    span:
+    - body
+    - 6002
+    - 6002
+  label: 寶勝院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-67
+    span:
+    - body
+    - 6018
+    - 6018
+  label: 觀主院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-68
+    span:
+    - body
+    - 6041
+    - 6041
+  label: 七佛東院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-69
+    span:
+    - body
+    - 6072
+    - 6072
+  label: 普賢院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-70
+    span:
+    - body
+    - 6092
+    - 6092
+  label: 極樂院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-71
+    span:
+    - body
+    - 6163
+    - 6163
+  label: 廢院
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-72
+    span:
+    - body
+    - 6450
+    - 6450
+  label: 支院後記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-73
+    span:
+    - body
+    - 6488
+    - 6488
+  label: 夢觀堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-74
+    span:
+    - body
+    - 6522
+    - 6522
+  label: 西山塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-75
+    span:
+    - body
+    - 6595
+    - 6595
+  label: 論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-76
+    span:
+    - body
+    - 6820
+    - 6820
+  label: 開士志
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-77
+    span:
+    - body
+    - 6823
+    - 6823
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-78
+    span:
+    - body
+    - 6878
+    - 6878
+  label: 釋匡護
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-79
+    span:
+    - body
+    - 6952
+    - 6952
+  label: 釋文偁
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-80
+    span:
+    - body
+    - 7155
+    - 7155
+  label: 釋弘則
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-81
+    span:
+    - body
+    - 7287
+    - 7287
+  label: 釋智亮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-82
+    span:
+    - body
+    - 7505
+    - 7505
+  label: 釋常岌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-83
+    span:
+    - body
+    - 7638
+    - 7638
+  label: 釋令言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-84
+    span:
+    - body
+    - 7712
+    - 7712
+  label: 釋宣壹
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-85
+    span:
+    - body
+    - 7859
+    - 7859
+  label: 釋叔端
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-86
+    span:
+    - body
+    - 8016
+    - 8016
+  label: 釋道昭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-87
+    span:
+    - body
+    - 8361
+    - 8361
+  label: 釋襲禮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-88
+    span:
+    - body
+    - 8502
+    - 8502
+  label: 釋省僜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-89
+    span:
+    - body
+    - 8695
+    - 8695
+  label: 釋從允
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-90
+    span:
+    - body
+    - 8819
+    - 8819
+  label: 釋玄應
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-91
+    span:
+    - body
+    - 9120
+    - 9120
+  label: 釋文展
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-92
+    span:
+    - body
+    - 9243
+    - 9243
+  label: 釋挺贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-93
+    span:
+    - body
+    - 9348
+    - 9348
+  label: 釋行通
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-94
+    span:
+    - body
+    - 9473
+    - 9473
+  label: 釋師寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-95
+    span:
+    - body
+    - 9656
+    - 9656
+  label: 釋棲岑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-96
+    span:
+    - body
+    - 9810
+    - 9810
+  label: 釋棲霞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-97
+    span:
+    - body
+    - 9989
+    - 9989
+  label: 釋法周
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-98
+    span:
+    - body
+    - 10137
+    - 10137
+  label: 釋宗已
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-99
+    span:
+    - body
+    - 10216
+    - 10216
+  label: 釋清豁
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-100
+    span:
+    - body
+    - 10591
+    - 10591
+  label: 釋法騫
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-101
+    span:
+    - body
+    - 10722
+    - 10722
+  label: 釋禹昌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-102
+    span:
+    - body
+    - 10851
+    - 10851
+  label: 釋自然
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-103
+    span:
+    - body
+    - 10908
+    - 10908
+  label: 釋有評
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-104
+    span:
+    - body
+    - 10990
+    - 10990
+  label: 釋惟慎
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-105
+    span:
+    - body
+    - 11095
+    - 11095
+  label: 釋本觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-106
+    span:
+    - body
+    - 11382
+    - 11382
+  label: 釋可遵
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-107
+    span:
+    - body
+    - 11501
+    - 11501
+  label: 釋子琦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-108
+    span:
+    - body
+    - 11857
+    - 11857
+  label: 釋道英
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-109
+    span:
+    - body
+    - 11928
+    - 11928
+  label: 釋有朋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-110
+    span:
+    - body
+    - 12147
+    - 12147
+  label: 釋法超
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-111
+    span:
+    - body
+    - 12416
+    - 12416
+  label: 釋志添
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-112
+    span:
+    - body
+    - 12555
+    - 12555
+  label: 釋定諸
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-113
+    span:
+    - body
+    - 12683
+    - 12683
+  label: 粥主
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-114
+    span:
+    - body
+    - 12821
+    - 12821
+  label: 釋戒環
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-115
+    span:
+    - body
+    - 12975
+    - 12975
+  label: 釋敦炤
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-116
+    span:
+    - body
+    - 13080
+    - 13080
+  label: 釋太初
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-117
+    span:
+    - body
+    - 13218
+    - 13218
+  label: 釋了性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-118
+    span:
+    - body
+    - 13312
+    - 13312
+  label: 釋玅恩
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-119
+    span:
+    - body
+    - 13599
+    - 13599
+  label: 釋契祖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-120
+    span:
+    - body
+    - 13868
+    - 13868
+  label: 釋如炤
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-121
+    span:
+    - body
+    - 14079
+    - 14079
+  label: 釋大圭
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-122
+    span:
+    - body
+    - 14213
+    - 14213
+  label: 釋正映
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-123
+    span:
+    - body
+    - 14443
+    - 14443
+  label: 釋本源
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-124
+    span:
+    - body
+    - 14601
+    - 14601
+  label: 論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-125
+    span:
+    - body
+    - 14803
+    - 14803
+  label: 藝文志
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-126
+    span:
+    - body
+    - 14822
+    - 14822
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-127
+    span:
+    - body
+    - 14897
+    - 14897
+  label: 碑記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-128
+    span:
+    - body
+    - 14899
+    - 14899
+  label: 重建開元寺記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-129
+    span:
+    - body
+    - 15851
+    - 15851
+  label: 重脩法堂、甘露戒壇記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-130
+    span:
+    - body
+    - 16191
+    - 16191
+  label: 開元寺弭災頌功德碑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-131
+    span:
+    - body
+    - 17350
+    - 17350
+  label: 重脩開元寺記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-132
+    span:
+    - body
+    - 18136
+    - 18136
+  label: 夢觀堂記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-133
+    span:
+    - body
+    - 18507
+    - 18507
+  label: 息見閣記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-134
+    span:
+    - body
+    - 18828
+    - 18828
+  label: 重興尊勝閣記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-135
+    span:
+    - body
+    - 19356
+    - 19356
+  label: 開元寺題壁
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-136
+    span:
+    - body
+    - 19862
+    - 19862
+  label: 序、跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-137
+    span:
+    - body
+    - 19864
+    - 19864
+  label: 紫雲開士傳序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-138
+    span:
+    - body
+    - 20416
+    - 20416
+  label: 開元寺志序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-139
+    span:
+    - body
+    - 20857
+    - 20857
+  label: 跋開元寺志後
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-140
+    span:
+    - body
+    - 21415
+    - 21415
+  label: 重脩戒壇序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-141
+    span:
+    - body
+    - 21825
+    - 21825
+  label: 重脩曾爐寺記
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-142
+    span:
+    - body
+    - 22162
+    - 22162
+  label: 十奇頌卷跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-143
+    span:
+    - body
+    - 22260
+    - 22260
+  label: 偈頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-144
+    span:
+    - body
+    - 22262
+    - 22262
+  label: 十奇頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-145
+    span:
+    - body
+    - 22584
+    - 22584
+  label: 蓮寺粧塑迦葉佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-146
+    span:
+    - body
+    - 22619
+    - 22619
+  label: 蓮寺盖山門屋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-147
+    span:
+    - body
+    - 22653
+    - 22653
+  label: 蓮寺盖湼槃堂戒壇造塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-148
+    span:
+    - body
+    - 22691
+    - 22691
+  label: 題文殊唯識疏真蹟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-149
+    span:
+    - body
+    - 22727
+    - 22727
+  label: 蓮寺都寺鑄羹飯二銅鑊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-150
+    span:
+    - body
+    - 22765
+    - 22765
+  label: 都寺開僧堂天井移廊路
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-151
+    span:
+    - body
+    - 22803
+    - 22803
+  label: 題文殊謄唯識註
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-152
+    span:
+    - body
+    - 22838
+    - 22838
+  label: 詠開元雙塔金標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-153
+    span:
+    - body
+    - 22909
+    - 22909
+  label: 春日同姚雲臺寅丈、池太常明洲、黃觀察肖源，開元寺角巾登塔，用扇頭韵，續成五七言各一律
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-154
+    span:
+    - body
+    - 23052
+    - 23052
+  label: 和前韵（姚純臣）
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-155
+    span:
+    - body
+    - 23161
+    - 23161
+  label: 和前韵（袁崇友）
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-156
+    span:
+    - body
+    - 23468
+    - 23468
+  label: 和前韵（池浴德）
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-157
+    span:
+    - body
+    - 23673
+    - 23673
+  label: 和前韵（黃文炳）
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-158
+    span:
+    - body
+    - 23783
+    - 23783
+  label: 重修開元寺，詩以志喜
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-159
+    span:
+    - body
+    - 23858
+    - 23858
+  label: 送紫雲若我祐上人入都請藏經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-160
+    span:
+    - body
+    - 24124
+    - 24124
+  label: 題開元寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-161
+    span:
+    - body
+    - 24297
+    - 24297
+  label: 元宵燈尊勝閣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-162
+    span:
+    - body
+    - 24359
+    - 24359
+  label: 再登尊勝閣用前韵
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-163
+    span:
+    - body
+    - 24423
+    - 24423
+  label: 論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-164
+    span:
+    - body
+    - 24551
+    - 24551
+  label: 田賦志
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-165
+    span:
+    - body
+    - 24554
+    - 24554
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-166
+    span:
+    - body
+    - 24600
+    - 24600
+  label: 晉江縣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-167
+    span:
+    - body
+    - 24654
+    - 24654
+  label: 南安縣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-168
+    span:
+    - body
+    - 24735
+    - 24735
+  label: 惠安縣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-169
+    span:
+    - body
+    - 24821
+    - 24821
+  label: 同安縣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-170
+    span:
+    - body
+    - 24849
+    - 24849
+  label: 安溪縣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-171
+    span:
+    - body
+    - 24898
+    - 24898
+  label: 永春縣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-172
+    span:
+    - body
+    - 24954
+    - 24954
+  label: 僊遊縣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-173
+    span:
+    - body
+    - 25000
+    - 25000
+  label: 莆田縣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-174
+    span:
+    - body
+    - 25020
+    - 25020
+  label: 龍溪、長泰二縣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0541_GA_001-mulu-175
+    span:
+    - body
+    - 25043
+    - 25043
+  label: 論
+  type: mulu
+  level: 1
+hash: sha256:84f03c03c54505ea233e609433692e393e45e9a7363c34c28fa6e8503b197187

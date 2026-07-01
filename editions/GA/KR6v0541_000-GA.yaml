@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0541/ga/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 泉州開元寺志
+  edition:
+    short: ga
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/GA/GA058/GA058n0062.xml
+    old_id: GA058n0062
+hash: sha256:95a56cb053c9c183e7bee5d23ac23f5a1e1e44f9e0f43d9868e52621a00cff8d
